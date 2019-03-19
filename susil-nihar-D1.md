@@ -22,6 +22,7 @@ c. FILTER FOR SMALL PARTICLES (CARBON FILTER, CHEMICAL FILTER)
 5. CNC
 
 6. SAW
+
 a. Scroll Saw (For cutting woods)
 
 b. Bann Saw
